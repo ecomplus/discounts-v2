@@ -9,7 +9,7 @@
     "logs": "firebase functions:log"
   },
   "engines": {
-    "node": "20"
+    "node": "26.15.1"
   },
   "dependencies": {
     "@ecomplus/application-sdk": "^3.0.1",
